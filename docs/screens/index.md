@@ -19,7 +19,7 @@ A **screen** in SignPresenter is the hardware running your signage — a Fire TV
 - **[Overlays](./overlays)** — add a scrolling marquee, corner logo, or live clock
 - **[Soundboard / Pro Audio](./soundboard)** — splitting audio out to a sound system
 - **[Running Offline](./running-offline)** — keep showing content with no internet
-- **[Older Fire Sticks](./older-firesticks)** — issues and workarounds with legacy hardware
+- **[Older Fire Sticks](./older-firesticks)** — models that are no longer supported, and what to do
 - **[ChiroThinTV setup](./chirothintv)** — the chiropractic-clinic vertical, end to end
 
 ## Pairing a TV

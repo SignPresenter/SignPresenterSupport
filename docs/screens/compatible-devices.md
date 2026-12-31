@@ -12,7 +12,7 @@ SignPresenter works on Android devices, Fire TV devices, and many smart TVs. Not
 </div>
 
 :::tip The easiest compatibility check
-**Search for "SignPresenter" in your device's app store.** If it shows up, it works — this includes many smart TVs with Google Play or Fire OS built in.
+**Search for "SignPresenter" in your device's app store.** If it shows up, it works — this includes many smart TVs with Google Play or Fire OS built in. If the app asks you to **log in** instead of showing a 4-digit pairing code, it's the old version, which is no longer supported.
 :::
 
 ---
@@ -53,9 +53,17 @@ The [Google TV Streamer](https://store.google.com/us/product/google_tv_streamer)
 
 ## What about Fire Sticks?
 
-### Older Fire Sticks (Fire OS) — fully supported
+### Fire OS 7 or newer — fully supported
 
-If you already own a Fire Stick running **Fire OS** (Android-based), it continues to work with SignPresenter. No changes needed.
+If you already own a Fire Stick running **Fire OS 7 or newer**, it works with SignPresenter. No changes needed.
+
+### Fire OS 6 or older — not supported
+
+Fire Sticks running **Fire OS 6 or older** can't run the current SignPresenter app and need to be replaced. This includes the **Fire TV Stick 4K (1st generation)**, which can't be updated past Fire OS 6. See [Older Fire Sticks](./older-firesticks).
+
+:::note How to check your version
+On the Fire Stick, go to **Settings → My Fire TV → About** (called **Device & Software → About** on some models). The Fire OS version is listed under **Software Version**.
+:::
 
 ### Newer Fire Sticks (Vega OS) — limited support
 
@@ -71,5 +79,5 @@ For a reliable, fully-supported setup we recommend the onn. devices above rather
 ## Related
 
 - [Initial Setup Walkthrough](../getting-started/initial-setup)
-- [Older Fire Sticks](./older-firesticks) — known issues with legacy hardware
+- [Older Fire Sticks](./older-firesticks) — models that are no longer supported
 - ["Still Watching?" pop-up](../troubleshooting/still-watching) — disabling Fire OS inactivity timeouts
