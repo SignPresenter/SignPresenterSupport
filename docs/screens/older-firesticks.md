@@ -1,31 +1,31 @@
 ---
 title: Older Fire Sticks
-description: Known issues with legacy Fire Stick hardware, and how to work around them.
+description: Fire Sticks running Fire OS 6 or older are no longer supported. How to tell if you have one, and what to do.
 ---
 
 # Older Fire Sticks
 
 <div className="article-intro">
 
-Older Fire Sticks (the ones that ask you to log in instead of pairing with a 4-digit code) run a legacy version of the SignPresenter app. They still work, but they struggle with some videos. Here's how to tell, and what to do about it.
+Older Fire Sticks (the ones that ask you to log in instead of pairing with a 4-digit code) run a legacy version of the SignPresenter app that is no longer supported. Logging in on these devices no longer works, even with the correct password. Here's how to tell if you have one, and what to do about it.
 
 </div>
 
 ## How to tell if you have an older Fire Stick
 
-You'll know you have a legacy device if SignPresenter requires you to **log in** instead of pairing the Fire Stick from the website with a 4-digit code.
+You'll know you have a legacy device if SignPresenter requires you to **log in** instead of pairing the Fire Stick from the website with a 4-digit code. These devices run **Fire OS 6 or older**, such as the **Fire TV Stick 4K (1st generation)**, and can't install the current app.
 
-The biggest symptom is that some videos will fail to play smoothly, or you'll see a screen like this:
+On a device that was already logged in, some videos may also fail to play smoothly, or you'll see a screen like this:
 
 ![Older Fire Stick error](https://user-images.githubusercontent.com/65249159/193816328-5d29c2fd-6a47-4aa0-81d2-73173a46134a.jpeg)
 
-## Recommended fix: upgrade the Stick
+## The fix: replace the device
 
-The cleanest solution is to replace the device with a current-generation [Fire TV Stick HD](https://amzn.to/3letCr1) — about $25 and fully compatible.
+Replace it with one of the devices we recommend in [Compatible Devices](./compatible-devices). Check that guide before buying another Fire Stick: the newest ones run Vega OS, which has limitations such as no vertical screen mode.
 
-## Workaround: lower the resolution
+## Temporary workaround for video problems: lower the resolution
 
-If you can't upgrade right away, you can reduce the issue (not eliminate it) by lowering the Stick's output resolution.
+This won't fix a login problem. If your older Fire Stick is already logged in and still playing, you can reduce the issue (not eliminate it) by lowering the Stick's output resolution.
 
 1. Press **Home** on the Fire Stick remote to exit SignPresenter.
 

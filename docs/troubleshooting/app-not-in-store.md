@@ -15,7 +15,7 @@ SignPresenter supports specific platforms — Apple TV and Roku are not currentl
 
 ### Amazon Fire TV devices
 
-SignPresenter works on **Amazon Fire Sticks** and **Fire TVs** running **Fire OS** (Android-based).
+SignPresenter works on **Amazon Fire Sticks** and **Fire TVs** running **Fire OS 7 or newer**.
 
 **Recommended:** [Fire TV Stick HD](https://www.amazon.com/dp/B0CQMRKRV5) — the most affordable option with auto-reboot capability, perfect for 24/7 signage.
 
@@ -30,12 +30,13 @@ Budget-friendly Android options:
 
 ### Built-in Fire TVs
 
-TVs with built-in **Fire OS** work out of the box.
+TVs with built-in **Fire OS 7 or newer** work out of the box.
 
 ## Not supported
 
 - **Apple TV** — not currently available
 - **Roku** — not currently available
+- **Fire Sticks on Fire OS 6 or older**, including the Fire TV Stick 4K (1st generation) — can't run the current app. See [Older Fire Sticks](../screens/older-firesticks).
 - **Fire TV Stick 4K Select** — runs Vega OS (not Fire OS) and is not compatible. See the [device compatibility guide](../screens/compatible-devices) for details.
 
 ## Quick compatibility test
